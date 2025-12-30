@@ -1,0 +1,15 @@
+../Core/Src/main.c:74:6:HAL_TIM_PWM_PulseFinishedCallback	2
+../Core/Src/main.c:87:6:Example_BasicColors	1
+../Core/Src/main.c:106:6:Example_FillColor	1
+../Core/Src/main.c:113:6:Example_KnightRider	7
+../Core/Src/main.c:144:6:Example_ColorWipe	2
+../Core/Src/main.c:155:6:Example_Sparkle	1
+../Core/Src/main.c:168:6:Example_Fire	8
+../Core/Src/main.c:225:6:Animation_Update	7
+../Core/Src/main.c:265:6:Animation_SetMode	1
+../Core/Src/main.c:276:5:main	1
+../Core/Src/main.c:334:6:SystemClock_Config	3
+../Core/Src/main.c:380:13:MX_TIM3_Init	4
+../Core/Src/main.c:427:13:MX_DMA_Init	1
+../Core/Src/main.c:446:13:MX_GPIO_Init	1
+../Core/Src/main.c:470:6:Error_Handler	1

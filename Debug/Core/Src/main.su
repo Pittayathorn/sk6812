@@ -1,0 +1,15 @@
+../Core/Src/main.c:74:6:HAL_TIM_PWM_PulseFinishedCallback	16	static
+../Core/Src/main.c:87:6:Example_BasicColors	40	static
+../Core/Src/main.c:106:6:Example_FillColor	16	static
+../Core/Src/main.c:113:6:Example_KnightRider	24	static
+../Core/Src/main.c:144:6:Example_ColorWipe	24	static
+../Core/Src/main.c:155:6:Example_Sparkle	24	static
+../Core/Src/main.c:168:6:Example_Fire	48	static
+../Core/Src/main.c:225:6:Animation_Update	24	static
+../Core/Src/main.c:265:6:Animation_SetMode	16	static
+../Core/Src/main.c:276:5:main	24	static
+../Core/Src/main.c:334:6:SystemClock_Config	88	static
+../Core/Src/main.c:380:13:MX_TIM3_Init	48	static
+../Core/Src/main.c:427:13:MX_DMA_Init	16	static
+../Core/Src/main.c:446:13:MX_GPIO_Init	24	static
+../Core/Src/main.c:470:6:Error_Handler	4	static,ignoring_inline_asm
