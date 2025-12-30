@@ -7,9 +7,9 @@
 ../Core/Src/main.c:168:6:Example_Fire	48	static
 ../Core/Src/main.c:225:6:Animation_Update	24	static
 ../Core/Src/main.c:265:6:Animation_SetMode	16	static
-../Core/Src/main.c:276:5:main	24	static
-../Core/Src/main.c:334:6:SystemClock_Config	88	static
-../Core/Src/main.c:380:13:MX_TIM3_Init	48	static
-../Core/Src/main.c:427:13:MX_DMA_Init	16	static
-../Core/Src/main.c:446:13:MX_GPIO_Init	24	static
-../Core/Src/main.c:470:6:Error_Handler	4	static,ignoring_inline_asm
+../Core/Src/main.c:276:5:main	32	static
+../Core/Src/main.c:337:6:SystemClock_Config	88	static
+../Core/Src/main.c:383:13:MX_TIM3_Init	48	static
+../Core/Src/main.c:430:13:MX_DMA_Init	16	static
+../Core/Src/main.c:449:13:MX_GPIO_Init	24	static
+../Core/Src/main.c:473:6:Error_Handler	4	static,ignoring_inline_asm

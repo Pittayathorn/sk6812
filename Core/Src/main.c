@@ -308,6 +308,7 @@ int main(void)
       Example_ColorWipe(SK6812_GREEN, 50);
       Example_ColorWipe(SK6812_BLUE, 50);
       Example_ColorWipe(SK6812_WHITE, 50);
+      Example_ColorWipe(SK6812_WARM_WHITE, 50);
 
       HAL_Delay(500);
 
@@ -319,7 +320,9 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-	  Animation_Update();
+//	  Animation_Update();
+	  Example_FillColor(SK6812_WHITE);
+//	  Example_ColorWipe(SK6812_WHITE, 255);
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
